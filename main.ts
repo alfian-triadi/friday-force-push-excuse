@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "In my defense, main looked at me first — so I force-pushed it on a Friday and left the weekend to do the code review.";
+  "In my defense, main looked at me first, so I force-pushed it on a Friday and left the weekend to do the code review.";
 
 if (LINE.length < 1 || LINE.length > 200 || LINE.includes("\n")) {
   throw new Error("entry line must be a single line of 1-200 characters");
